@@ -1,0 +1,20 @@
+{
+  "code_error": 0,
+  "cpu_stress": 1,
+  "dns_error": 2,
+  "io_fault": 3,
+  "jvm_cpu": 4,
+  "jvm_exception": 5,
+  "jvm_gc": 6,
+  "jvm_latency": 7,
+  "memory_stress": 8,
+  "network_corrupt": 9,
+  "network_delay": 10,
+  "network_loss": 11,
+  "node_cpu_stress": 12,
+  "node_disk_fill": 13,
+  "node_memory_stress": 14,
+  "pod_failure": 15,
+  "pod_kill": 16,
+  "target_port_misconfig": 17
+}
